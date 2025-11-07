@@ -1,4 +1,4 @@
-_The following is a transcription of the Chaotic Dawn of Perim Official Rulebook._
+_The following is a transcription of the Chaotic™ Dawn of Perim™ Official Rulebook._
 
 # Apprentice Rules
 
