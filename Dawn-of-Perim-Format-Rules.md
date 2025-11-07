@@ -36,9 +36,23 @@ yet! Battlegear and Mugic Cards are covered under the
 Master Rules.
 
 ## Location Step
-he first thing the Active Player does on their turn Is reveal the top card of their Location Deck by turning it face up. This Location is where all the action will take place this turn and determines which Creature will have Initiative in combat — we will get to that in a minute. The Location also has some other effects that are covered under the Master Rules. When the other player becomes the Active Player, they will use their own Location Deck to provide a Location for their turn.
+The first thing the Active Player does on their turn Is reveal the top card of their Location Deck by turning it face up. This Location is where all the action will take place this turn and determines which Creature will have Initiative in combat — we will get to that in a minute. The Location also has some other effects that are covered under the Master Rules. When the other player becomes the Active Player, they will use their own Location Deck to provide a Location for their turn.
 
 Now that you have revealed the Location, it is time to get down to business.
+
+## Action Step: Movement & Start of Combat
+
+1. You must move at least one Creature each turn.
+
+2. Each Creature may move one space per turn in any direction,
+unless stated otherwise on a card.
+
+3. You may not move a Creature into a space occupied by another -
+Creature you control.
+
+4. If your Creature moves into a space occupied by an opponent's Creature, you start combat.
+
+5. You may only start one combat per turn. (The first turn of any game must have a combat since all the spaces on the Battle-board are occupied).
 
 TODO
 
