@@ -1,6 +1,6 @@
-## Apprentice Rules
+# Apprentice Rules
 
-**Object of the Game**
+## Object of the Game**
 
 You win the game by defeating all of the Creatures controlled by
 your opponent.
@@ -40,7 +40,7 @@ Now that you have revealed the Location, it is time to get down to business.
 
 TODO
 
-## Master Rules
+# Master Rules
 
 A complete game of Chaotic plays just like the basic game with two
 new card types - Battlegear and Mugic - and a few additional rules:
