@@ -1,4 +1,5 @@
 Welcome to the ChaosTCG-Engine wiki!
 
-- [[Dawn of Perim Format Rules]](Dawn of Perim Format Rules)
-- [[Card Inventory]](Card Inventory)
+- [Format Rules](Dawn of Perim Format Rules)
+- [[Dawn of Perim Format Rules]]
+- [[Card Inventory]]
