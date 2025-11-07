@@ -5,7 +5,7 @@
 You win the game by defeating all of the Creatures controlled by
 your opponent.
 
-## Setting up a Game of Chaotic
+## Setting up a Game of Chaotic:
 
 1. Unfold and lay out your Playmat so that you can read the Chaotic logo.
 
@@ -33,7 +33,7 @@ way, with the Playmats forming one diamond- shaped Battleboard;
 yet! Battlegear and Mugic Cards are covered under the
 Master Rules.
 
-### STEP 1 - LOCATION STEP:
+### Location Step
 he first thing the Active Player does on their turn Is reveal the top card of their Location Deck by turning it face up. This Location is where all the action will take place this turn and determines which Creature will have Initiative in combat — we will get to that in a minute. The Location also has some other effects that are covered under the Master Rules. When the other player becomes the Active Player, they will use their own Location Deck to provide a Location for their turn.
 
 Now that you have revealed the Location, it is time to get down to business.
