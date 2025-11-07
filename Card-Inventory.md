@@ -1,97 +1,32 @@
-# Creatures
+# Creatures 
 
 ## OverWorld Tribe
 
-### Arias
-### Attacat
-### Blazier
-### Blügon
-### Bodal
-### Crawsectus
-### Donmar
-### Dractyl
-### Frafdo
-### Gespedan
-### Heptadd
-### Intress
-### Laarina
-### Maglax
-### Maxxor
-### Najarin
-### Owis
-### Psimion
-### Rellim
-### Slurhk
-### Staluk
-### Tangath Toborn
-### Tartarek
-### Velreth
-### Vidav
-### Xaerv
-### Yokkis
-### Zalic
-
-## Underworld Tribe
-
-### Barath Beyond
-### Borth-Majar
-### Chaor
-Dardemus
-Drakness
-Ghuul
-Grook
-H'earring
-Kerric
-Khybon
-Klasp
-Krekk
-Kughar
-Lord Van Bloot
-Magmon
-Miklon
-Nauthilax
-Pyrithion
-Rarran
-Rothar
-Skithia
-Skreeth
-Solvis
-Takinom
-Toxis
-Ulmar
-Xield
-Zaur
-Danian Tribe
-
-Ekuud
-Formicidor
-Galin
-Hota
-Ibiaan
-Junda
-Kannen
-Kebna
-Lhad
-Lore
-Mallash
-Odu-Bathax
-Skartalas
-Valanii Levaan
-Wamma
-Mipedian Tribe
-
-Ario
-Biondu
-Brathe
-Malvadine
-Marquis Darini
-Prince Mudeenu
-Qwun
-Shimmark
-Siado
-Sobtjek
-Tiaane
-Ubliqun
-Uro
-Vinta
-Zhade
+[Arias](https://chaotic.fandom.com/wiki/Arias)
+[Attacat](https://chaotic.fandom.com/wiki/Attacat)
+[Blazier](https://chaotic.fandom.com/wiki/Blazier)
+[Blügon](https://chaotic.fandom.com/wiki/Bl%C3%BCgon)
+[Bodal](https://chaotic.fandom.com/wiki/Bodal)
+[Crawsectus](https://chaotic.fandom.com/wiki/Crawsectus)
+[Donmar](https://chaotic.fandom.com/wiki/Donmar)
+[Dractyl](https://chaotic.fandom.com/wiki/Dractyl)
+[Frafdo](https://chaotic.fandom.com/wiki/Frafdo)
+[Gespedan](https://chaotic.fandom.com/wiki/Gespedan)
+[Heptadd](https://chaotic.fandom.com/wiki/Heptadd)
+[Intress](https://chaotic.fandom.com/wiki/Intress)
+[Laarina](https://chaotic.fandom.com/wiki/Laarina)
+[Maglax](https://chaotic.fandom.com/wiki/Maglax)
+[Maxxor](https://chaotic.fandom.com/wiki/Maxxor)
+[Najarin](https://chaotic.fandom.com/wiki/Najarin)
+[Owis](https://chaotic.fandom.com/wiki/Owis)
+[Psimion](https://chaotic.fandom.com/wiki/Psimion)
+[Rellim](https://chaotic.fandom.com/wiki/Rellim)
+[Slurhk](https://chaotic.fandom.com/wiki/Slurhk)
+[Staluk](https://chaotic.fandom.com/wiki/Staluk)
+[Tangath Toborn](https://chaotic.fandom.com/wiki/Tangath_Toborn)
+[Tartarek](https://chaotic.fandom.com/wiki/Tartarek)
+[Velreth](https://chaotic.fandom.com/wiki/Velreth)
+[Vidav](https://chaotic.fandom.com/wiki/Vidav)
+[Xaerv](https://chaotic.fandom.com/wiki/Xaerv)
+[Yokkis](https://chaotic.fandom.com/wiki/Yokkis)
+[Zalic](https://chaotic.fandom.com/wiki/Zalic)
